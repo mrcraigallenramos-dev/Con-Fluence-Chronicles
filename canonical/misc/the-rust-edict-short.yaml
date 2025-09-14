@@ -1,0 +1,18 @@
+id: misc-the-rust-edict-short-b143a89b
+name: |
+  The Rust Edict
+  
+  Short
+category: misc
+description: |
+  # Epilogue — The Rust Edict
+  
+  Short closing hook. See [[Series Roadmap]].
+source:
+  file: epilogue.md
+  section_heading: 
+  line_start: 1
+  line_end: 4
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:16.055051Z

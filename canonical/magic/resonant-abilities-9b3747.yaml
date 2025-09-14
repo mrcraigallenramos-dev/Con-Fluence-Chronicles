@@ -1,0 +1,19 @@
+id: magic-resonant-abilities-5c3c5a3b
+name: Resonant Abilities
+category: magic
+description: |
+  ## Resonant Abilities
+  Lysandra's unique hybrid resonance makes her a master of psychological and social warfare.
+  - **Emotional Dissonance**: She can subtly influence the emotional state of individuals or small groups, amplifying feelings of doubt, paranoia, or mistrust to fracture alliances.
+  - **Ordered Illusions**: She can create flawless, geometrically perfect illusions to mislead and deceive.
+  - **Biometric Forgery**: In one of her most insidious moves, she is able to spoof biometric data, such as a person's heartbeat, to manipulate resonance-based technology and even impersonate others within a soul-bond. She uses this to turn [[Jhace]] against [[Tiffani]].
+  
+  ---
+source:
+  file: Lysandra Vane.md
+  section_heading: Lysandra Vane > Resonant Abilities
+  line_start: 47
+  line_end: 53
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:20.374910Z

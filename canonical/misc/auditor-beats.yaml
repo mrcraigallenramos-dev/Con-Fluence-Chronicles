@@ -1,0 +1,25 @@
+id: misc-auditor-beats-ef312c09
+name: |
+  Auditor
+  
+  Beats
+category: misc
+description: |
+  Interlude B — “Ripples” (Salee & Eries seeds)
+  
+  Word target: 350–550
+  POV: Neutral vignettes / Auditor
+  
+  Beats:
+  - Salee heals and gains followers; Eries uses decay to patch infrastructure.
+  - Auditor catalogues their emergent notes.
+  
+  # Prose
+source:
+  file: InterludeB_Ripples_Salee_Eries.md
+  section_heading: 
+  line_start: 1
+  line_end: 12
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:18.664254Z

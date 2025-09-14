@@ -1,0 +1,28 @@
+id: misc-core-beats-7de63951
+name: Core Beats
+category: misc
+description: |
+  ---
+  tags: saga/novella/chapter
+  title: "A Lie in the Code"
+  word_target: 900-1100
+  ---
+  
+  # Chapter 4 — A Lie in the Code
+  
+  **Purpose:** Heist-style infiltration and upload of the phantom-load patch.
+  
+  **Core Beats**
+  - Night infiltration of turbine cathedral; silent, practiced duet moves.
+  - Bypass security; access core terminal; code the patch.
+  - The turbine hum shifts; a hollow undertone appears.
+  
+  **Forensic Breadcrumb:** Hidden Null Node cavity created beneath turbine (visible on a deep schematic for a split second).
+source:
+  file: 04_A-Lie-in-the-Code.md
+  section_heading: 
+  line_start: 1
+  line_end: 17
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:18.664254Z

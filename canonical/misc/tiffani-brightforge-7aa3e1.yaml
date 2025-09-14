@@ -1,0 +1,14 @@
+id: misc-tiffani-brightforge-83a79caf
+name: Tiffani Brightforge
+category: misc
+description: |
+  # Veyra
+  Clockmother’s acolyte, consumed by time obsession. Whispers seeded phrases aligned by [[Tiffani Brightforge]].
+source:
+  file: Veyra.md
+  section_heading: 
+  line_start: 1
+  line_end: 3
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:19.946467Z

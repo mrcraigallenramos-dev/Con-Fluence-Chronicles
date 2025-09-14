@@ -1,0 +1,16 @@
+id: misc-starfall-observatory-capital-68d777cb
+name: |
+  Starfall Observatory
+  Capital
+category: misc
+description: |
+  # Starfall Observatory
+  Capital of the [[The Stellar Reaches]], a city built into a mountain that touches the cosmic void.
+source:
+  file: Starfall Observatory.md
+  section_heading: 
+  line_start: 1
+  line_end: 2
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:17.775278Z

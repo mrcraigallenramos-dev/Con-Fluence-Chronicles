@@ -1,0 +1,27 @@
+id: misc-core-beats-ba592267
+name: Core Beats
+category: misc
+description: |
+  ---
+  tags: saga/novella/chapter
+  title: "Gravity's Hiccup"
+  word_target: 800-1000
+  ---
+  
+  # Chapter 8 — Gravity's Hiccup
+  
+  **Purpose:** Bad guys close in; the Null Node manifests oddities.
+  
+  **Core Beats**
+  - Tools float for a beat; water drips upward — micro black-hole symptoms.
+  - Jhace senses wrongness; discovers festival scheduled over the anomaly.
+  
+  **End Beat:** Festival will take place above the anomaly — rising stakes.
+source:
+  file: 08_Gravitys-Hiccup.md
+  section_heading: 
+  line_start: 1
+  line_end: 16
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:18.664254Z

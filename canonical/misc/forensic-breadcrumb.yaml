@@ -1,0 +1,20 @@
+id: misc-forensic-breadcrumb-8339fc5a
+name: Forensic Breadcrumb
+category: misc
+description: |
+  # Chapter 1: Hook — Meltdown (Opening)
+  
+  ## Summary
+  Alarms, hum, turbine failing. In medias res opening.
+  
+  ## Notes
+  - POV: Neutral/Field tech → Jhace
+  - Forensic Breadcrumb: Diagnostic logs begin to show anomalies.
+source:
+  file: Chapter_1.md
+  section_heading: 
+  line_start: 1
+  line_end: 9
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:18.664254Z

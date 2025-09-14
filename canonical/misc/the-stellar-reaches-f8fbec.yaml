@@ -1,0 +1,14 @@
+id: misc-the-stellar-reaches-b110f0a1
+name: The Stellar Reaches
+category: misc
+description: |
+  # The Cosmic Grove
+  A forest in the [[The Stellar Reaches]] where trees grow toward distant stars and ancient prophecies linger.
+source:
+  file: The Cosmic Grove.md
+  section_heading: 
+  line_start: 1
+  line_end: 2
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:17.775278Z

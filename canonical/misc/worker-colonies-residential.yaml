@@ -1,0 +1,16 @@
+id: misc-worker-colonies-residential-927a2113
+name: |
+  Worker Colonies
+  Residential
+category: misc
+description: |
+  # Worker Colonies
+  Residential-industrial zones designed to maximize Vitaflow extraction; centers of unrest.
+source:
+  file: Worker Colonies.md
+  section_heading: 
+  line_start: 1
+  line_end: 2
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:17.775278Z

@@ -1,0 +1,18 @@
+id: misc-end-beat-4cb62942
+name: End Beat
+category: misc
+description: |
+  ### Interlude A: "The Architect's Ledger"
+  * Purpose: Foreshadow weaponization.
+  * Core Beats:
+      - Calix receives schematics.
+      - His engineers strip them of humane aspects, simulate them as city-breaking weapons.
+  * End Beat: Calix smiles: "Perfect. A cannon that makes the target provide its own ammunition."
+source:
+  file: Interlude_A_The_Architects_Ledger.md
+  section_heading: 
+  line_start: 1
+  line_end: 7
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:18.664254Z

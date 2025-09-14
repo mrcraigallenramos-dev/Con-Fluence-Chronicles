@@ -1,0 +1,19 @@
+id: magic-resonant-abilities-60904c38
+name: Resonant Abilities
+category: magic
+description: |
+  ## Resonant Abilities
+  Toren's mastery of [[Form]] is purely for tactical and strategic application.
+  - **Systemic Analysis**: He can perceive the resonance of large-scale systemsa city's infrastructure, a battle formationto identify their weakest points.
+  - **Structural Reinforcement**: His primary ability is to channel his resonance into existing structures, reinforcing them to an incredible degree, making them temporarily indestructible.
+  - **Orderly Confluence**: He can impose a field of rigid order, dampening chaotic resonant energies and forcing them into predictable patterns, making him a powerful counter to more volatile resonants.
+  
+  ---
+source:
+  file: Toren.md
+  section_heading: Toren > Resonant Abilities
+  line_start: 47
+  line_end: 53
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:20.374910Z

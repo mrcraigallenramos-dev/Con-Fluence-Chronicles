@@ -1,0 +1,17 @@
+id: magic-resonant-abilities-5bd57c88
+name: Resonant Abilities
+category: magic
+description: |
+  ## Resonant Abilities
+  Brighlee's primary ability is a rare form of [[Wholeness]] resonance.
+  - **Resonance Amplification**: She can act as a powerful conduit, taking in an ally's Soulpulse and amplifying it dramatically. This allows a single resonant to achieve effects that would normally require a whole group, making her the ultimate force multiplier and support character.
+  
+  ---
+source:
+  file: Brighlee.md
+  section_heading: Brighlee > Resonant Abilities
+  line_start: 47
+  line_end: 51
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:19.946467Z

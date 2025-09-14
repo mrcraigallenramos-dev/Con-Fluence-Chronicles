@@ -1,0 +1,21 @@
+id: misc-forensic-breadcrumbs-f4903db0
+name: Forensic Breadcrumbs
+category: misc
+description: |
+  # Forensic Breadcrumbs — Novella 1.1
+  
+  * Diagnostic log anomaly:
+    ```
+    phase_delta: +0.03 composite_anom [Jhace/Tiffani] timestamp 00:42:11
+    ```
+  * Jhace’s fleeting vision of a cold geometric lattice hidden inside Tiffani’s warmth.
+  * Security feed: aide handing a slate and coat to the vagrant later known as Mobel.
+  * Repeated whispered term: **“recalibrate.”**
+source:
+  file: Novella1.1_forensic_snippets.md
+  section_heading: 
+  line_start: 1
+  line_end: 10
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:18.664254Z

@@ -1,0 +1,21 @@
+id: locations-the-world-spine-network-c373822f
+name: The World Spine Network
+category: locations
+description: |
+  ## The World Spine Network
+  
+  The world is interconnected by the World Spine, a planetary nervous system composed of Vitaflow convergence points and energy streams.
+  
+  * **Primary Nodes**: Seven major Vitaflow convergence points, one located in each kingdom.  
+  * **Secondary Networks**: Hundreds of smaller nodes that create a planetary-wide network.  
+  * **The Deep Spine**: An underground network that connects all surface nodes.  
+  * **Resonance Rivers**: Streams of pure Vitaflow that flow between the major nodes.  
+  * **Null Zones**: Areas where the Spine was damaged, creating regions that are dead to magic.
+source:
+  file: Aethelgard.md
+  section_heading: Aethelgard / Aethros > The World Spine Network
+  line_start: 28
+  line_end: 37
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:17.775278Z

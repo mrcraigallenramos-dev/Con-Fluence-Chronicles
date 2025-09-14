@@ -1,0 +1,22 @@
+id: characters-characters-ddbe9927
+name: Characters
+category: characters
+description: |
+  ## Characters
+  - [[Jhace]]
+  - [[Tiffani]]
+  - [[Ember (The Null Child)]]
+  - [[Calix]]
+  - [[Vael]]
+  - [[Lysandra Vane]]
+  - [[Alara]]
+  - [[Brighlee]]
+  - [[Toren]]
+source:
+  file: Core Characters.md.md
+  section_heading: Core Characters > Characters
+  line_start: 6
+  line_end: 16
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:19.946467Z

@@ -1,0 +1,14 @@
+id: misc-iron-republics-d9c675b1
+name: Iron Republics
+category: misc
+description: |
+  # Calix
+  A leading industrialist and ideological figure tied to the rise of the [[Iron Republics]] and their emphasis on utilitarian efficiency.
+source:
+  file: Calix.md
+  section_heading: 
+  line_start: 1
+  line_end: 2
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:17.775278Z

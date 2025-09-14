@@ -1,0 +1,27 @@
+id: scenes-chapter-10-the-silent-overtone-199b3fb4
+name: |
+  Chapter 10: "The Silent Overtone"
+category: scenes
+description: |
+  ### Chapter 10: "The Silent Overtone"
+  - **Purpose**: Finale.
+  - **Core Beats**:
+    - Jhace attempts **Fathombreak**, resonance-deaf, guided only by Tiffani’s taps. Blind trust.
+    - He dissolves lattice into dust. City saved.
+    - EMT cuff-sync logs biometric string:  
+      ```
+      biom_signature: JH-Δ.42 | BPM: 187 (sync unstable)
+      ```
+    - Calix observes, linking biometrics to future security systems.
+    - Final image: dust glittering with **brace-serial IDs**.
+  - **POV**: Jhace, final neutral forensic shot.
+  - **Word Target**: 1,300–1,800.
+source:
+  file: Novella_1.4_Blueprint.md
+  section_heading: |
+    Novella 1.4: The Rust Edict (Blueprint) > Chapter Beats > Chapter 10: "The Silent Overtone"
+  line_start: 112
+  line_end: 125
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:18.664254Z

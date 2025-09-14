@@ -1,0 +1,19 @@
+id: magic-resonant-abilities-8bff5f55
+name: Resonant Abilities
+category: magic
+description: |
+  ## Resonant Abilities
+  As a powerful [[Decay]] resonant, Vael's abilities are focused on entropy and the truth of collapse.
+  - **Tether Auditing**: She can "read" the tether IDs connected to a resonant, allowing her to track their impact on the world and assess the risk they pose.
+  - **Accelerated Entropy**: She can accelerate the natural process of decay, rusting armor, crumbling structures, and unraveling spells.
+  - **Fracture Perception**: Her power allows her to intuitively see the weak pointsboth physical and metaphysicalin any system, person, or argument.
+  
+  ---
+source:
+  file: Vael.md
+  section_heading: Vael > Resonant Abilities
+  line_start: 47
+  line_end: 53
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:20.374910Z

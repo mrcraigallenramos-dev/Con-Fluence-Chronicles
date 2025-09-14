@@ -1,0 +1,18 @@
+id: magic-resonant-abilities-78e5eaad
+name: Resonant Abilities
+category: magic
+description: |
+  ## Resonant Abilities
+  Eira's abilities are unique to the seers of the Stellar Reaches.
+  - **Stellar Resonance Seership**: She is not a wielder of resonance but a reader of it. She can interpret the complex patterns in auroras, starlight, and frost to see fragmented, often symbolic, glimpses of possible futures.
+  - **Double-Edged Prophecies**: Her visions are always true in some form, but they are rarely literal and are often incomplete. This makes them dangerous, as a misinterpretation can be just as deadly as the event she is trying to warn against.
+  
+  ---
+source:
+  file: Eira_Frostbound.md
+  section_heading: Eira Frostbound > Resonant Abilities
+  line_start: 45
+  line_end: 50
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:20.374910Z

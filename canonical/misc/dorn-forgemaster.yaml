@@ -1,0 +1,17 @@
+id: misc-dorn-forgemaster-0187bcd8
+name: |
+  Dorn
+  Forgemaster
+category: misc
+description: |
+  # Dorn
+  Forgemaster’s brute, loyal through violence. 
+  Serves as a looming force against [[Jhace]] and [[Nyra]].
+source:
+  file: Dorn.md
+  section_heading: 
+  line_start: 1
+  line_end: 4
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:19.946467Z

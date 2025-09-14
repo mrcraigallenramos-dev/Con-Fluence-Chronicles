@@ -1,0 +1,19 @@
+id: magic-resonant-abilities-f4c24497
+name: Resonant Abilities
+category: magic
+description: |
+  ## Resonant Abilities
+  Kellan's resonance gives him unparalleled control over sound.
+  - **Perfect Mimicry**: He can flawlessly replicate any sound or voice he has heard, from a specific person's speech to the grinding gears of a machine.
+  - **Auditory Illusions**: He can project sounds and create complex, layered soundscapes, making him a master of misdirection and psychological warfare.
+  - **Sonic Manipulation**: With focus, he can dampen sound in an area to create a zone of silence for stealth, or concentrate sound waves into concussive blasts and solidified "echo blades."
+  
+  ---
+source:
+  file: Kellan_Echo_Irons.md
+  section_heading: Kellan “Echo” Irons > Resonant Abilities
+  line_start: 45
+  line_end: 51
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:20.374910Z

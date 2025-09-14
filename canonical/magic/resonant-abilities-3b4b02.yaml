@@ -1,0 +1,19 @@
+id: magic-resonant-abilities-815987e2
+name: Resonant Abilities
+category: magic
+description: |
+  ## Resonant Abilities
+  Marael is a powerful [[Wholeness]] resonant, but her knowledge sets her apart.
+  - **Advanced Healing**: She is a master healer, capable of mending deep physical and spiritual wounds.
+  - **Forbidden Rites**: Her true strength lies in her secret knowledge of ancient rites that predate the Tribunal. These can have powerful and unpredictable effects, such as performing a true soul-cleansing, warding off cosmic horrors, or communicating with the lingering echoes of the dead.
+  - **Sacred Lore**: She is a living repository of forgotten scriptures and historical knowledge, often providing the crucial context or solution that the group needs.
+  
+  ---
+source:
+  file: Marael.md
+  section_heading: Marael > Resonant Abilities
+  line_start: 45
+  line_end: 51
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:20.374910Z

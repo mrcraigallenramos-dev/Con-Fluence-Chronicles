@@ -1,0 +1,13 @@
+id: scenes-chapter-beats-b8cc5ab7
+name: Chapter Beats
+category: scenes
+description: ## Chapter Beats
+source:
+  file: Novella_1.4_Blueprint.md
+  section_heading: |
+    Novella 1.4: The Rust Edict (Blueprint) > Chapter Beats
+  line_start: 9
+  line_end: 10
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:18.664254Z

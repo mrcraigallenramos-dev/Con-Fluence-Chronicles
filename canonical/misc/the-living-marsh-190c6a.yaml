@@ -1,0 +1,14 @@
+id: misc-the-living-marsh-f2255975
+name: The Living Marsh
+category: misc
+description: |
+  # The Living Marsh
+  A sentient wetland in the [[The Shadow Marches]] that responds to nearby Vitaflow.
+source:
+  file: The Living Marsh.md
+  section_heading: 
+  line_start: 1
+  line_end: 2
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:17.775278Z

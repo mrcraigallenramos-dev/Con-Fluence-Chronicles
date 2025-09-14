@@ -1,0 +1,19 @@
+id: magic-resonant-abilities-1a49fa1f
+name: Resonant Abilities
+category: magic
+description: |
+  ## Resonant Abilities
+  Braxus's resonance is a unique blend of structure and harmony, allowing him to manipulate sound and vibration.
+  - **Sonic Amplification**: He can channel resonance through his warhammer, turning each strike into a sonic blast that can shatter stone and deafen foes.
+  - **Harmonic Reinforcement**: By "singing" to metal as he forges it, he can imbue weapons and armor with a controlled resonance that makes them incredibly durable and resistant to decay or corruption.
+  - **Bardic Resonance**: He can use the old guild-songs and sagas as a form of resonant storytelling, projecting the sounds and feelings of the past into the minds of his listeners.
+  
+  ---
+source:
+  file: Braxus_Hammersong.md
+  section_heading: Braxus Hammersong > Resonant Abilities
+  line_start: 45
+  line_end: 51
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:20.374910Z

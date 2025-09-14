@@ -1,0 +1,16 @@
+id: misc-orven-listener-cd4b0867
+name: |
+  Orven
+  Listener
+category: misc
+description: |
+  # Orven
+  Listener, catalogues whispers and secrets. Accidentally uncovers fragments of [[Tiffani Brightforge]]’s audit codes.
+source:
+  file: Orven.md
+  section_heading: 
+  line_start: 1
+  line_end: 3
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:19.946467Z

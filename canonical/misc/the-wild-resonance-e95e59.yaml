@@ -1,0 +1,14 @@
+id: misc-the-wild-resonance-e584b392
+name: The Wild Resonance
+category: misc
+description: |
+  # Wanderer's Way
+  Ephemeral trade routes in the [[The Wild Resonance]] that appear to those who are needed to travel them.
+source:
+  file: Wanderer's Way.md
+  section_heading: 
+  line_start: 1
+  line_end: 2
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:17.775278Z

@@ -1,0 +1,18 @@
+id: misc-hollowgate-opens-short-b2732b8c
+name: |
+  Hollowgate Opens
+  
+  Short
+category: misc
+description: |
+  # Epilogue — Hollowgate Opens
+  
+  Short closing hook. See [[Series Roadmap]].
+source:
+  file: epilogue.md
+  section_heading: 
+  line_start: 1
+  line_end: 4
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:19.946467Z

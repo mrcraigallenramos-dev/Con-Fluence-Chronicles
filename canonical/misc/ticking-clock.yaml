@@ -1,0 +1,28 @@
+id: misc-ticking-clock-432ffcd1
+name: Ticking Clock
+category: misc
+description: |
+  ---
+  tags: saga/novella/chapter
+  title: "A Ticking Clock"
+  word_target: 800-1100
+  ---
+  
+  # Chapter 2 — A Ticking Clock
+  
+  **Purpose:** Escalate stakes; show powerlessness vs bureaucracy.
+  
+  **Core Beats**
+  - Tiffani's brace falters as turbine throttling begins.
+  - Jhace seeks alternatives; hits bureaucratic indifference.
+  - Forensic breadcrumb: `phase_delta = –3.00` appears in public logs; Jhace dismisses it.
+  
+  **End Beat:** Tiffani hints at "another way" — an efficiency heresy.
+source:
+  file: 02_A-Ticking-Clock.md
+  section_heading: 
+  line_start: 1
+  line_end: 17
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:18.664254Z

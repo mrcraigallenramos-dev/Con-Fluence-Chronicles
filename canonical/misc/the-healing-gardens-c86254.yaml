@@ -1,0 +1,14 @@
+id: misc-the-healing-gardens-7dadc773
+name: The Healing Gardens
+category: misc
+description: |
+  # The Great Infirmary
+  The largest medical complex in the [[The Healing Gardens]], where both body and soul are treated.
+source:
+  file: The Great Infirmary.md
+  section_heading: 
+  line_start: 1
+  line_end: 2
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:17.775278Z

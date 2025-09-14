@@ -1,0 +1,17 @@
+id: misc-cilla-glassworker-5dab02f9
+name: |
+  Cilla
+  Glassworker
+category: misc
+description: |
+  # Cilla
+  Glassworker apprentice, fragile hope of Strathmoor. 
+  Represents innocence for heroes like [[Jhace]].
+source:
+  file: Cilla.md
+  section_heading: 
+  line_start: 1
+  line_end: 4
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:19.946467Z

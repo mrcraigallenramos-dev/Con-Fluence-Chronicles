@@ -1,0 +1,23 @@
+id: scenes-chapter-3-the-descent-92215ef9
+name: |
+  Chapter 3: "The Descent"
+category: scenes
+description: |
+  ### Chapter 3: "The Descent"
+  * **Purpose**: A tense infiltration into a sacred, forbidden space.
+  * **Core Beats**:
+      - T&J, along with a nervous guild **tech**, bypass the lockdown to access the hidden entrance to the Debug Vault.
+      - The vault is ancient and strange, filled with humming, arcane machinery that feels more like a temple than a lab.
+      - They locate the recalibration table and the tech begins bringing the ancient systems online.
+  * **Characters/POV**: Alternating Jhace POV with a neutral, tense description of their actions.
+  * **Word Target**: 800–1,100.
+  * **End Beat**: The machinery whirs to life. The tech, looking at the energy readings, mutters, "The power draw is... impossible."
+source:
+  file: Novella1.5_Blueprint.md
+  section_heading: |
+    Novella 1.5: The Recalibration (Chapter Beats) > Chapter 3: "The Descent"
+  line_start: 23
+  line_end: 32
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:17.775278Z

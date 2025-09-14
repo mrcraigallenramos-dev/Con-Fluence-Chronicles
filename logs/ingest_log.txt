@@ -1,0 +1,1033 @@
+Ingestion batch @ 2025-09-14T19:46:16.055051Z
+characters: 0
+locations: 0
+magic: 0
+events: 0
+scenes: 88
+misc: 161
+[OK] Auditor's Ledger.md: 14 entities, 1 chunks
+[OK] Forensic Breadcrumb Index.md: 21 entities, 1 chunks
+[OK] README.md: 9 entities, 1 chunks
+[OK] Series Roadmap.md: 41 entities, 1 chunks
+[OK] chapter-beat-template.md: 1 entities, 1 chunks
+[OK] generated_index.md: 2 entities, 2 chunks
+[OK] Vault_Conventions.md: 8 entities, 1 chunks
+[OK] README.md: 2 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] README.md: 2 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 3 entities, 1 chunks
+[OK] forensic-pointers.md: 3 entities, 1 chunks
+[OK] README.md: 4 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 3 entities, 1 chunks
+[OK] forensic-pointers.md: 3 entities, 1 chunks
+[OK] README.md: 4 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+Ingestion batch @ 2025-09-14T19:46:16.748538Z
+characters: 0
+locations: 0
+magic: 0
+events: 0
+scenes: 91
+misc: 67
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] README.md: 2 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] README.md: 2 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+Ingestion batch @ 2025-09-14T19:46:17.306137Z
+characters: 0
+locations: 0
+magic: 0
+events: 0
+scenes: 91
+misc: 73
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] README.md: 2 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 3 entities, 1 chunks
+[OK] forensic-pointers.md: 3 entities, 1 chunks
+[OK] README.md: 4 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 3 entities, 1 chunks
+[OK] forensic-pointers.md: 3 entities, 1 chunks
+[OK] README.md: 4 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] README.md: 2 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+Ingestion batch @ 2025-09-14T19:46:17.775278Z
+characters: 0
+locations: 2
+magic: 3
+events: 0
+scenes: 41
+misc: 779
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] Auditor's Ledger.md: 14 entities, 1 chunks
+[OK] Forensic Breadcrumb Index.md: 21 entities, 1 chunks
+[OK] README.md: 9 entities, 1 chunks
+[OK] Series Roadmap.md: 41 entities, 1 chunks
+[OK] Healing Gardens.md: 18 entities, 1 chunks
+[OK] Index.md: 24 entities, 1 chunks
+[OK] Iron Republics.md: 21 entities, 1 chunks
+[OK] Resonance Tribunal.md: 17 entities, 1 chunks
+[OK] State Enforcers.md: 17 entities, 1 chunks
+[OK] The Ceiling Breakers.md: 20 entities, 1 chunks
+[OK] The Found Family.md: 17 entities, 1 chunks
+[OK] The Null Orders.md: 21 entities, 1 chunks
+[OK] The Vitaflow Merchants.md: 17 entities, 1 chunks
+[OK] The Wild Resonance.md: 21 entities, 1 chunks
+[OK] Twilight Courts.md: 17 entities, 1 chunks
+[OK] Aethelgard.md: 1 entities, 1 chunks
+[OK] Aurelius Prime.md: 2 entities, 1 chunks
+[OK] Brightforge Haven.md: 2 entities, 1 chunks
+[OK] Entropy's Edge.md: 2 entities, 1 chunks
+[OK] Gearwright's Throne.md: 3 entities, 1 chunks
+[OK] Starfall Observatory.md: 2 entities, 1 chunks
+[OK] The Golden Dominion.md: 13 entities, 1 chunks
+[OK] The Healing Gardens.md: 14 entities, 1 chunks
+[OK] The Iron Republics.md: 12 entities, 1 chunks
+[OK] The Neutral Spire.md: 2 entities, 1 chunks
+[OK] The Shadow Marches.md: 12 entities, 1 chunks
+[OK] The Stellar Reaches.md: 14 entities, 1 chunks
+[OK] The Twilight Courts.md: 12 entities, 1 chunks
+[OK] The Wild Resonance.md: 20 entities, 1 chunks
+[OK] Calix.md: 1 entities, 1 chunks
+[OK] Faction Embassies.md: 2 entities, 1 chunks
+[OK] Foundry Houses.md: 2 entities, 1 chunks
+[OK] Gravity Wells.md: 2 entities, 1 chunks
+[OK] Resonance Springs.md: 2 entities, 1 chunks
+[OK] Resonance Storms.md: 2 entities, 1 chunks
+[OK] Rot Zones.md: 2 entities, 1 chunks
+[OK] Seed_Map.md: 3 entities, 1 chunks
+[OK] Stellar Reaches Nomads.md: 2 entities, 1 chunks
+[OK] The Arbitration Chambers.md: 2 entities, 1 chunks
+[OK] The Cosmic Grove.md: 2 entities, 1 chunks
+[OK] The Great Engines.md: 2 entities, 1 chunks
+[OK] The Great Infirmary.md: 2 entities, 1 chunks
+[OK] The Living Marsh.md: 2 entities, 1 chunks
+[OK] The Memorial Gardens.md: 2 entities, 1 chunks
+[OK] The Merchant's Quarter.md: 3 entities, 1 chunks
+[OK] The Observatory Rings.md: 2 entities, 1 chunks
+[OK] The Shattered Spire.md: 2 entities, 1 chunks
+[OK] The Singing Stones.md: 2 entities, 1 chunks
+[OK] The Treaty Halls.md: 2 entities, 1 chunks
+[OK] Tiffani_Auditor_Dossier.md: 4 entities, 1 chunks
+[OK] Transformation Grounds.md: 2 entities, 1 chunks
+[OK] Vitaflow Merchants.md: 1 entities, 1 chunks
+[OK] Vitaflow Mines.md: 2 entities, 1 chunks
+[OK] Void Sanctuaries.md: 3 entities, 1 chunks
+[OK] Wanderer's Way.md: 2 entities, 1 chunks
+[OK] Wild Resonance Nomads.md: 2 entities, 1 chunks
+[OK] Worker Colonies.md: 1 entities, 1 chunks
+[OK] Divine_Principles.md: 3 entities, 1 chunks
+[OK] Fathombreak.md: 1 entities, 1 chunks
+[OK] Index.md: 1 entities, 1 chunks
+[OK] Resonance_Forms.md: 10 entities, 1 chunks
+[OK] Soul_Bonding.md: 6 entities, 1 chunks
+[OK] Soul_Resonance.md: 1 entities, 1 chunks
+[OK] Vitaflow.md: 1 entities, 1 chunks
+[OK] Auditor’s Ledger.md: 55 entities, 2 chunks
+[OK] Forensic Breadcrumb Index.md: 133 entities, 3 chunks
+[OK] generated_index.md: 2 entities, 2 chunks
+[OK] Reality Engine Dashboard.md: 1 entities, 1 chunks
+[OK] Series Roadmap.md: 51 entities, 2 chunks
+[OK] Vault_Conventions.md: 8 entities, 1 chunks
+[OK] README.md: 13 entities, 1 chunks
+[OK] Novella1.5_Blueprint.md: 10 entities, 3 chunks
+[OK] Novella1.5_forensic_snippets.md: 1 entities, 1 chunks
+[OK] Novella1.5_README.md: 5 entities, 1 chunks
+[OK] Chapter1_TheWhiteSkyMorning.md: 0 entities, 1 chunks
+[OK] Chapter2_TheAuditorsGambit.md: 0 entities, 1 chunks
+[OK] Chapter3_TheDescent.md: 0 entities, 1 chunks
+Ingestion batch @ 2025-09-14T19:46:18.664254Z
+characters: 1
+locations: 1
+magic: 0
+events: 0
+scenes: 58
+misc: 159
+[OK] Chapter4_OneLastTime.md: 0 entities, 1 chunks
+[OK] Chapter6_Recalibrate.md: 0 entities, 1 chunks
+[OK] Chapter7_TheCobaltSupernova.md: 0 entities, 1 chunks
+[OK] Chapter8_TheSilenceAfter.md: 0 entities, 1 chunks
+[OK] Epilogue_AGodClaim.md: 0 entities, 1 chunks
+[OK] InterludeA_TheFourArguments.md: 0 entities, 1 chunks
+[OK] InterludeB_TheAwakening.md: 0 entities, 1 chunks
+[OK] Novella1.1_forensic_snippets.md: 1 entities, 1 chunks
+[OK] Novella1.1_README.md: 4 entities, 1 chunks
+[OK] Novella_1.1_Blueprint.md: 3 entities, 1 chunks
+[OK] Chapter_1.md: 2 entities, 1 chunks
+[OK] Chapter_2.md: 3 entities, 1 chunks
+[OK] Chapter_3.md: 2 entities, 1 chunks
+[OK] Chapter_4.md: 3 entities, 1 chunks
+[OK] Chapter_5.md: 3 entities, 1 chunks
+[OK] Chapter_6.md: 3 entities, 1 chunks
+[OK] Chapter_7.md: 2 entities, 1 chunks
+[OK] Chapter_8.md: 2 entities, 1 chunks
+[OK] Epilogue_A_Name_Made.md: 1 entities, 1 chunks
+[OK] InterludeA_Mobel_Slate.md: 0 entities, 1 chunks
+[OK] InterludeB_Ripples_Salee_Eries.md: 1 entities, 1 chunks
+[OK] Novella_1.2_Blueprint.md: 0 entities, 2 chunks
+[OK] Novella_1.2_forensic_snippets.md: 1 entities, 1 chunks
+[OK] Novella_1.2_README.md: 5 entities, 1 chunks
+[OK] 01_The-Price-of-a-Scar.md: 5 entities, 1 chunks
+[OK] 02_A-Ticking-Clock.md: 3 entities, 1 chunks
+[OK] 03_The-Efficiency-Heresy.md: 3 entities, 1 chunks
+[OK] 04_A-Lie-in-the-Code.md: 3 entities, 1 chunks
+[OK] 05_The-First-Tap.md: 3 entities, 1 chunks
+[OK] 06_The-Golden-Gear.md: 4 entities, 1 chunks
+[OK] 07_Interlude-The-Unseen-Promotion.md: 3 entities, 1 chunks
+[OK] 08_Gravitys-Hiccup.md: 3 entities, 1 chunks
+[OK] 09_The-Unlicensed-Ghost.md: 3 entities, 1 chunks
+[OK] 10_A-Grave-for-a-Secret.md: 3 entities, 1 chunks
+[OK] Novella_1.3_Blueprint.md: 9 entities, 1 chunks
+[OK] Novella_1.3_forensic_snippets.md: 2 entities, 1 chunks
+[OK] Novella_1.3_README.md: 1 entities, 1 chunks
+[OK] Chapter_10_Three_Cents_Poorer.md: 4 entities, 1 chunks
+[OK] Chapter_1_The_Bell_and_the_Beggar.md: 4 entities, 1 chunks
+[OK] Chapter_2_A_Childs_Cough.md: 2 entities, 1 chunks
+[OK] Chapter_3_The_Secret_Ward.md: 2 entities, 1 chunks
+[OK] Chapter_4_The_Mirrored_Cage.md: 3 entities, 1 chunks
+[OK] Chapter_5_The_Tap_Code_Bridge.md: 4 entities, 1 chunks
+[OK] Chapter_6_A_Fragile_Peace.md: 4 entities, 1 chunks
+[OK] Chapter_8_The_Fading_Hum.md: 4 entities, 1 chunks
+[OK] Chapter_9_The_Sickness_in_the_Cure.md: 3 entities, 1 chunks
+[OK] Interlude_A_The_Architects_Ledger.md: 3 entities, 1 chunks
+[OK] Interlude_B_The_Fourth_Note.md: 3 entities, 1 chunks
+[OK] Novella1.4_forensic_snippets.md: 2 entities, 1 chunks
+[OK] Novella1.4_README.md: 4 entities, 1 chunks
+[OK] Novella_1.4_Blueprint.md: 11 entities, 2 chunks
+[OK] Chapter_10_The_Silent_Overtone.md: 1 entities, 1 chunks
+[OK] Chapter_1_Dust_in_the_Weld.md: 0 entities, 1 chunks
+[OK] Chapter_2_The_Red_Bloom.md: 1 entities, 1 chunks
+[OK] Chapter_3_A_Mercy_Weapon.md: 1 entities, 1 chunks
+[OK] Chapter_4_The_City_on_Stitches.md: 1 entities, 1 chunks
+[OK] Chapter_6_The_Ringing_of_Bells.md: 1 entities, 1 chunks
+[OK] Chapter_7_The_Lattice_Bites_Back.md: 1 entities, 1 chunks
+[OK] Chapter_9_The_Auditors_Equation.md: 1 entities, 1 chunks
+[OK] Interlude_A_The_Unseen_Accountant.md: 1 entities, 1 chunks
+[OK] Interlude_B_The_Fourth_Decay.md: 1 entities, 1 chunks
+[OK] README.md: 2 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+Ingestion batch @ 2025-09-14T19:46:19.079633Z
+characters: 0
+locations: 0
+magic: 0
+events: 0
+scenes: 91
+misc: 73
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] README.md: 2 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 3 entities, 1 chunks
+[OK] forensic-pointers.md: 3 entities, 1 chunks
+[OK] README.md: 4 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 3 entities, 1 chunks
+[OK] forensic-pointers.md: 3 entities, 1 chunks
+[OK] README.md: 4 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] README.md: 2 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+Ingestion batch @ 2025-09-14T19:46:19.522743Z
+characters: 0
+locations: 0
+magic: 0
+events: 0
+scenes: 91
+misc: 67
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] README.md: 2 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] README.md: 2 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+Ingestion batch @ 2025-09-14T19:46:19.946467Z
+characters: 9
+locations: 0
+magic: 5
+events: 0
+scenes: 73
+misc: 190
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 3 entities, 1 chunks
+[OK] forensic-pointers.md: 3 entities, 1 chunks
+[OK] README.md: 4 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 3 entities, 1 chunks
+[OK] forensic-pointers.md: 3 entities, 1 chunks
+[OK] README.md: 4 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] README.md: 2 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chap-01_beat_01.md: 1 entities, 1 chunks
+[OK] chap-02_beat_02.md: 1 entities, 1 chunks
+[OK] chap-03_beat_03.md: 1 entities, 1 chunks
+[OK] chap-04_beat_04.md: 1 entities, 1 chunks
+[OK] chap-05_beat_05.md: 1 entities, 1 chunks
+[OK] chap-06_beat_06.md: 1 entities, 1 chunks
+[OK] chap-07_beat_07.md: 1 entities, 1 chunks
+[OK] chap-08_beat_08.md: 1 entities, 1 chunks
+[OK] chap-09_beat_09.md: 1 entities, 1 chunks
+[OK] chap-10_beat_10.md: 1 entities, 1 chunks
+[OK] epilogue.md: 2 entities, 1 chunks
+[OK] forensic-pointers.md: 2 entities, 1 chunks
+[OK] README.md: 3 entities, 1 chunks
+[OK] chapter-beat-template.md: 1 entities, 1 chunks
+[OK] alara_betrayal.md: 16 entities, 1 chunks
+[OK] calix_betrayal.md: 20 entities, 1 chunks
+[OK] index_betrayal.md: 19 entities, 1 chunks
+[OK] lysandra_betrayal.md: 19 entities, 1 chunks
+[OK] tiffani_betrayal.md: 21 entities, 2 chunks
+[OK] Toren’s Betrayal.md: 18 entities, 1 chunks
+[OK] Core Characters.md.md: 1 entities, 1 chunks
+[OK] Secondary Characters.md.md: 2 entities, 1 chunks
+[OK] Arbiter_Kael.md: 1 entities, 1 chunks
+[OK] Brogan.md: 2 entities, 1 chunks
+[OK] Cilla.md: 1 entities, 1 chunks
+[OK] Dorn.md: 1 entities, 1 chunks
+[OK] Orven.md: 2 entities, 1 chunks
+[OK] Scribe_Malien.md: 2 entities, 1 chunks
+[OK] Selen.md: 2 entities, 1 chunks
+[OK] Veyra.md: 2 entities, 1 chunks
+[OK] Alara.md: 2 entities, 2 chunks
+[OK] Brighlee.md: 2 entities, 2 chunks
+[OK] Calix.md: 2 entities, 2 chunks
+[OK] Core Cast Index.md: 1 entities, 1 chunks
+[OK] Ember (The Null Child).md: 2 entities, 2 chunks
+[OK] Jhace.md: 2 entities, 2 chunks
+Ingestion batch @ 2025-09-14T19:46:20.374910Z
+characters: 10
+locations: 0
+magic: 9
+events: 0
+scenes: 0
+misc: 0
+[OK] Lysandra Vane.md: 2 entities, 2 chunks
+[OK] Tiffani.md: 1 entities, 3 chunks
+[OK] Toren.md: 2 entities, 2 chunks
+[OK] Vael.md: 2 entities, 2 chunks
+[OK] Braxus_Hammersong.md: 2 entities, 2 chunks
+[OK] Eira_Frostbound.md: 2 entities, 2 chunks
+[OK] Idrik_Rust_Tarn.md: 2 entities, 2 chunks
+[OK] Kellan_Echo_Irons.md: 2 entities, 2 chunks
+[OK] Marael.md: 2 entities, 2 chunks
+[OK] Sylara_Gloom.md: 2 entities, 2 chunks

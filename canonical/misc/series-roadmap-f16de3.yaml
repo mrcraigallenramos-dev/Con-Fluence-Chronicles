@@ -1,0 +1,15 @@
+id: misc-series-roadmap-6018462b
+name: Series Roadmap
+category: misc
+description: |
+  # Epilogue — The Heresy Engine
+  
+  Short closing hook. See [[Series Roadmap]].
+source:
+  file: epilogue.md
+  section_heading: 
+  line_start: 1
+  line_end: 4
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:17.775278Z

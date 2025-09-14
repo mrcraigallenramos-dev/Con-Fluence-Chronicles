@@ -1,0 +1,16 @@
+id: misc-selen-blind-05929e61
+name: |
+  Selen
+  Blind
+category: misc
+description: |
+  # Selen
+  Blind seer speaking in riddles. Sometimes her visions echo seeds planted by [[Tiffani Brightforge]].
+source:
+  file: Selen.md
+  section_heading: 
+  line_start: 1
+  line_end: 3
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:19.946467Z

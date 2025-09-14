@@ -1,0 +1,16 @@
+id: misc-faction-embassies-diplomatic-22cd27dd
+name: |
+  Faction Embassies
+  Diplomatic
+category: misc
+description: |
+  # Faction Embassies
+  Diplomatic enclaves in the [[Twilight Courts]] that overlap dimensions and host foreign delegations.
+source:
+  file: Faction Embassies.md
+  section_heading: 
+  line_start: 1
+  line_end: 2
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:17.775278Z

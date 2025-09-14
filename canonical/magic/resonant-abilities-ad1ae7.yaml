@@ -1,0 +1,19 @@
+id: magic-resonant-abilities-b90666ca
+name: Resonant Abilities
+category: magic
+description: |
+  ## Resonant Abilities
+  Sylara's mastery of [[Dissonance]] is subtle and psychological.
+  - **Perception Bending**: She can subtly alter how others perceive their surroundings, making things seem farther away, cloaking objects in shadow, or making a path seem like a dead end.
+  - **Memory Blurring**: She can make the specific details of a conversation or event fuzzy and unreliable in a person's memory. She doesn't erase memories, but she can make them feel like a dream, impossible to trust.
+  - **Whispering Network**: She can use the ambient resonance of her native Shadow Marches to carry her whispers along hidden routes, allowing her to both gather information and deliver messages with supernatural stealth.
+  
+  ---
+source:
+  file: Sylara_Gloom.md
+  section_heading: Sylara Gloom > Resonant Abilities
+  line_start: 45
+  line_end: 51
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:20.374910Z

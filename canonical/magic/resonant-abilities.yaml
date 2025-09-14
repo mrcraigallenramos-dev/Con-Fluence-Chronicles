@@ -1,0 +1,19 @@
+id: magic-resonant-abilities-94c47258
+name: Resonant Abilities
+category: magic
+description: |
+  ## Resonant Abilities
+  As a master of [[Wholeness]], Alara's abilities are focused on restoration and protection.
+  - **Trauma Healing**: She specializes in healing not just the physical body, but the spiritual and emotional wounds left behind by trauma.
+  - **Healing Networks**: She can create and sustain large "networks" of healing energy, allowing her to care for entire communities at once.
+  - [cite_start]**Prophetic Insight**: Her deep connection to the World Spine grants her occasional, fragmented visions of the future, which is how she discovers the prophecy about Tiffani and Jhace[cite: 3].
+  
+  ---
+source:
+  file: Alara.md
+  section_heading: Alara > Resonant Abilities
+  line_start: 47
+  line_end: 53
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:19.946467Z

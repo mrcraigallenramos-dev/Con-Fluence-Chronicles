@@ -1,0 +1,24 @@
+id: misc-magic-index-this-d36b3451
+name: |
+  Magic Index
+  
+  This
+category: misc
+description: |
+  # Magic Index
+  
+  This dashboard lists all magic-related lore entries.
+  
+  ```dataview
+  TABLE Entry, Subcategory, Status, Related
+  FROM "Lore/Magic"
+  SORT file.name asc
+  ```
+source:
+  file: Index.md
+  section_heading: 
+  line_start: 1
+  line_end: 10
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:17.775278Z

@@ -1,0 +1,23 @@
+id: scenes-beats-concise-e26c45a9
+name: Beats (concise)
+category: scenes
+description: |
+  ## Beats (concise)
+  - **Setup:** {setup}
+  - **Inciting incident:** {inciting}
+  - **Midpoint:** {midpoint}
+  - **Dark night:** {darknight}
+  - **Resolution / Cliff:** {resolution}
+  
+  **Word target:** {word_target}
+  **Forensic breadcrumb(s):** {forensic}
+  
+  [[{novella_link}]] • [[Forensic Breadcrumb Index]] • [[Auditor's Ledger]]
+source:
+  file: chapter-beat-template.md
+  section_heading: {chapter_title} > Beats (concise)
+  line_start: 10
+  line_end: 21
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:19.946467Z

@@ -1,0 +1,17 @@
+id: misc-brogan-smuggler-aa711248
+name: |
+  Brogan
+  Smuggler
+category: misc
+description: |
+  # Brogan
+  Smuggler navigating underworld gray zones. 
+  Supplies information occasionally to [[Thorn Fox]].
+source:
+  file: Brogan.md
+  section_heading: 
+  line_start: 1
+  line_end: 4
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:19.946467Z

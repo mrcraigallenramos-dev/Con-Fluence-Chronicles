@@ -1,0 +1,19 @@
+id: magic-resonant-abilities-12af7c8a
+name: Resonant Abilities
+category: magic
+description: |
+  ## Resonant Abilities
+  Calix's unique resonance allows him to manipulate systems on a grand scale.
+  - **System Optimization**: He can "see" the flow of resources, energy, and even personnel as a network of data, allowing him to identify and eliminate inefficiencies with ruthless precision.
+  - **Resonance Weaponization**: He is a master at reverse-engineering and scaling resonant effects. He takes Tiffani's "humane" quarantine cubicles and transforms the underlying principle into a city-scale **Spine-disruptor cannon**.
+  - **Biometric Synchronization**: He develops technology to sync the engines of his entire fleet to the precise rhythm of his own heartbeat, giving him absolute, centralized control.
+  
+  ---
+source:
+  file: Calix.md
+  section_heading: Calix > Resonant Abilities
+  line_start: 47
+  line_end: 53
+  tag: uploaded_bibles
+created_at: |
+  2025-09-14T19:46:19.946467Z
